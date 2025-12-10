@@ -1,9 +1,7 @@
-import React from 'react'
-
-const PagenotFound = () => {
+export default function PageNotFound() {
   return (
-    <div>PagenotFound</div>
-  )
+    <div>
+      <h1>Page not found 😢</h1>
+    </div>
+  );
 }
-
-export default PagenotFound

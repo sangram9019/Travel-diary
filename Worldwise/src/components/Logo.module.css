@@ -1,0 +1,13 @@
+.logo {
+  height: 5.2rem;
+}
+.image_container{
+  height: 5.2rem;
+  width: 150px;
+
+}
+.image_container img{
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
