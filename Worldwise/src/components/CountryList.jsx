@@ -2,7 +2,9 @@ import React from 'react'
 import styles from './CountryList.module.css'
 import CountryItem from './CountryItem'
 import Spinner from './Spinner'
-const CountryList = ({cities,isLoading}) => {
+import { useCities } from '../Contexts/CitiesContextProvider'
+const CountryList = () => {
+  const {cities,isLoading} = useCities()
   if (isLoading) return <Spinner/>
 
     // if(!cities.length)

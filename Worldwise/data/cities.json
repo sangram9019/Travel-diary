@@ -1,30 +1,6 @@
 {
   "cities": [
     {
-      "cityName": "Lisbon",
-      "country": "Portugal",
-      "emoji": "🇵🇹",
-      "date": "2027-10-31T15:59:59.138Z",
-      "notes": "My favorite city so far!",
-      "position": {
-        "lat": 38.727881642324164,
-        "lng": -9.140900099907554
-      },
-      "id": 73930385
-    },
-    {
-      "cityName": "Madrid",
-      "country": "Spain",
-      "emoji": "🇪🇸",
-      "date": "2027-07-15T08:22:53.976Z",
-      "notes": "",
-      "position": {
-        "lat": 40.46635901755316,
-        "lng": -3.7133789062500004
-      },
-      "id": 17806751
-    },
-    {
       "cityName": "Berlin",
       "country": "Germany",
       "emoji": "🇩🇪",
@@ -34,7 +10,40 @@
         "lat": 52.53586782505711,
         "lng": 13.376933665713324
       },
-      "id": 98443197
+      "id": "98443197"
+    },
+    {
+      "id": "3cf0",
+      "cityName": "Ahilyanagar",
+      "country": "India",
+      "date": "2026-01-09T07:36:29.546Z",
+      "notes": "This city is in the one of the sates of india called Maharastra it is very beautiful city",
+      "position": {
+        "lat": "19.04580700172308",
+        "lng": "74.76745605468751"
+      }
+    },
+    {
+      "id": "a33f",
+      "cityName": "Belagavi",
+      "country": "India",
+      "date": "2026-01-09T07:45:07.728Z",
+      "notes": "This  st pauls highscool in belgavi karnataka",
+      "position": {
+        "lat": "15.853666763187453",
+        "lng": "74.503510594368"
+      }
+    },
+    {
+      "id": "cddf",
+      "cityName": "Pune",
+      "country": "India",
+      "date": "2026-01-09T07:45:56.019Z",
+      "notes": "This is pune my current location\n",
+      "position": {
+        "lat": "18.520607552663222",
+        "lng": "73.85464668273927"
+      }
     }
   ]
 }
